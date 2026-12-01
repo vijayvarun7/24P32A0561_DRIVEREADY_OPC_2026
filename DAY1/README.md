@@ -1,9 +1,9 @@
 # Task 1 – Agentic AI: LLM Integration and Prompt Guard
 
-## 📌 Project Overview
+##  Project Overview
 This project demonstrates the implementation of Large Language Models (LLMs) using Groq API and LangChain. It includes a customer-support chatbot for Maya's Home Bakery and a prompt-injection detection example using Meta's Llama Prompt Guard model.
 
-## 🚀 Features
+##  Features
 
 - **Groq LLM Integration:** Uses Groq API to access large language models.
 - **LangChain Integration:** Implements the ChatGroq interface for interacting with LLMs.
@@ -11,7 +11,7 @@ This project demonstrates the implementation of Large Language Models (LLMs) usi
 - **System Prompt Engineering:** Defines chatbot behavior, rules, and response formatting.
 - **Prompt Injection Detection:** Uses Meta Llama Prompt Guard to identify potentially unsafe prompts.
 
-## 🛠️ Technologies Used
+##  Technologies Used
 
 - Python
 - LangChain
@@ -20,7 +20,7 @@ This project demonstrates the implementation of Large Language Models (LLMs) usi
 - Meta Llama Prompt Guard
 - Google Colab
 
-## ⚙️ Installation
+##  Installation
 
 Install the required libraries:
 
@@ -28,7 +28,7 @@ Install the required libraries:
 pip install langchain-groq groq
 ```
 
-## 🔑 API Configuration
+##  API Configuration
 
 1. Create an API key from [Groq Console](https://console.groq.com/).
 2. Open Google Colab.
@@ -36,7 +36,7 @@ pip install langchain-groq groq
 4. Add a secret named `GROQ_API_KEY`.
 5. Store your Groq API key as its value.
 
-## 💻 Implementation
+##  Implementation
 
 ### 1. Initialize the LLM
 
@@ -56,7 +56,7 @@ The chatbot is designed for Maya's Home Bakery with the following rules:
 
 The project uses the `meta-llama/llama-prompt-guard-2-22m` model to analyze user prompts and demonstrate protection against prompt-injection attempts.
 
-## ▶️ Execution
+##  Execution
 
 Run the Python file or execute the notebook cells sequentially in Google Colab.
 
@@ -68,7 +68,7 @@ print(ask("Can I get my order tomorrow?"))
 
 The chatbot responds according to the predefined bakery policies.
 
-## 🎯 Learning Outcomes
+##  Learning Outcomes
 
 - Understanding LLM integration with Groq.
 - Working with LangChain and ChatGroq.
@@ -77,6 +77,6 @@ The chatbot responds according to the predefined bakery policies.
 - Understanding prompt injection and AI security.
 - Exploring LLM-based prompt protection.
 
-## 👨‍💻 Author
+##  Author
 
 **VIJAY VARUN**
